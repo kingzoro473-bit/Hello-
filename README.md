@@ -1,4 +1,4 @@
-# ClawScan Trading Signal Agent — starter version
+gunicorn>=22.0,<24# ClawScan Trading Signal Agent — starter version
 
 This is a **signal and alert relay**, not an auto-trader. It does not place orders and does not require Delta Exchange API credentials.
 
